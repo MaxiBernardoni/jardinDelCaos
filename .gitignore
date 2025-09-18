@@ -1,0 +1,7 @@
+# Dependencias locales o caches (por si se añade tooling luego)
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+
+
